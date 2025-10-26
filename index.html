@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Restaurant Menu - View our delicious dishes">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-content">
+            <!-- Logo Section -->
+            <div class="logo-container" id="logoContainer">
+                <div class="logo-circle" id="logoCircle">
+                    <img src="" alt="Logo" id="logoImage" class="logo-img">
+                </div>
+            </div>
+
+            <!-- Header Text -->
+            <div class="header-text" id="headerText">
+                <p>ရခိုးလေး-လားမြို့လမ်းကြောင်း Hotel လမ်းဆက်ဝဲရဲ့</p>
+                <p>နံနက်ထမင်းစေ့ရပ်ချိုသီးသော့ ချောချဲစိမ်းရွက်ကြက်ကော်</p>
+                <p>ပြင်ဆင်ထုပ် ၁ ရခိုးလေးတိုင်းထောသောကြီ</p>
+                <p>0978143371, 09943186837</p>
+                <p>ဖိုင်းဝိုင်း (မနက် (၈) နာရီ မှ နေလည် (၃) နာရီ</p>
+                <p>အထ)</p>
+            </div>
+
+            <!-- Banner Image -->
+            <div class="banner-container">
+                <img src="" alt="Banner" id="bannerImage" class="banner-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="nav-container">
+            <div class="nav-item">
+                <button class="nav-btn" id="categoriesBtn" onclick="toggleCategories()">Categories ▼</button>
+                <!-- Category Dropdown -->
+                <div class="category-dropdown" id="categoryDropdown" style="display: none;">
+                    <div id="categoryList">
+                        <!-- Categories will be loaded here -->
+                    </div>
+                </div>
+            </div>
+            <div class="nav-item">
+                <button class="nav-btn" onclick="toggleSearch()">🔍 Search</button>
+            </div>
+            <div class="nav-item">
+                <a href="admin.html" class="admin-btn">Admin</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search-container" id="searchContainer" style="display: none;">
+        <input type="text" id="searchInput" placeholder="Search menu items..." onkeyup="searchMenu()">
+        <button onclick="clearSearch()" class="clear-search-btn">Clear</button>
+    </div>
+
+    <!-- Menu Section -->
+    <section class="menu-section">
+        <h2 class="section-title">ဆေါက်ဆွဲမျာ်း</h2>
+        <div class="menu-grid" id="menuGrid">
+            <!-- Menu items will be loaded dynamically -->
+        </div>
+    </section>
+
+    <!-- Menu Item Detail Modal -->
+    <div id="menuDetailModal" class="menu-detail-modal">
+        <div class="menu-detail-content">
+            <span class="menu-detail-close">&times;</span>
+            <img id="detailImage" class="menu-detail-image" src="" alt="">
+            <div class="menu-detail-info">
+                <h2 id="detailName"></h2>
+                <p id="detailPrice" class="menu-detail-price"></p>
+                <p id="detailDescription" class="menu-detail-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="customer.js"></script>
+</body>
+</html>
